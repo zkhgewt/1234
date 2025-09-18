@@ -1,0 +1,51 @@
+POST / HTTP/1.1
+Host: upload.qbox.me
+Accept: */*
+Content-Length: 131908
+Content-Type: multipart/form-data; boundary=------------------------2c98ff23717256a7
+
+--------------------------2c98ff23717256a7
+Content-Disposition: form-data; name="token"
+
+-RSM_Ic59lWk6V3GSlY0LcZbcvbfdCIVlr:o0wLa0YqeU9hMVyA8J9K6525gxI=:eyJkZWxldGVBZnRlckRheXMiOjsdfdsfXNuYXBzaG90OnNuYXBzaG90LkhOMUEwMDlHOU0xNjE5Mi5qcGciLCJkZWFkbGluZSI6Mzc3NDQxNzcyNn0=
+--------------------------2c98ff23717256a7
+Content-Disposition: form-data; name="key"
+
+snapshot.HN1A009G9M16192.jpg
+--------------------------2c98ff23717256a7
+Content-Disposition: form-data; name="file"; filename="rt_1756113726_695159.jpg"
+Content-Type: image/jpeg
+
+......JFIF.............C.
+.....
+....
+
+.....
+
+......#.%$"."!&+7/&)4)!"0A149;>>>%.DIC<H7=>;...C.
+...
+.....;("(;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;...........".....................................	
+.....................}........!1A..Qa."q.2....#B...R..$3br.	
+.....%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz.......................................................................................................	
+.....................w.......!1..AQ.aq."2...B....	#3R..br.
+.$4.%.....&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz..........................................................................................?..\.......\*...=3.A9'w$.S@g.X.B.D..#.....1$2C...|....9...H.......:`{...}w..Z.........{......7.pz..:d.%g.G.-..Y..\F...f....8....n.......;.wS.~..y...3s.8.cL.........*.C.W....V.
+v....
+.Xp.....V!.x# .g9..e.O......W..[d......ib.s...J.NI.....q8.Vm.....N.IT.....@L.G.z../....I..!...4.......#f....2o....'..... .Eq>..l.0j...o..w..B`Y^.V`.A....Fx9.p.ak
+
+
+
+HTTP/1.1 200 OK
+Server: openresty
+Date: Mon, 25 Aug 2025 09:22:07 GMT
+Content-Type: application/json
+Content-Length: 76
+Connection: keep-alive
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Vary: Origin
+X-Content-Type-Options: nosniff
+X-Reqid: c9gAAADIWXsh-F4Y
+X-Svr: UP
+X-Log: X-Log
+
+{"hash":"Fi6EGEdCeypauEkGzuWImpvCkJg9","key":"snapshot.HN1A009G9M16192.jpg"}
